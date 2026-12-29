@@ -4,7 +4,7 @@ import Play from "../assets/playstation.png"
 import Fromsoft from "../assets/fromsoftware.png"
 import Xbox from "../assets/Xbox.png"
 import Bendstudio from "../assets/bendstudio.png"
-import Cherry from "../assets/Cherry.png"
+import Cherry from "../assets/cherry.png"
 import Rockstar from "../assets/Rockstar.png"
 
 
