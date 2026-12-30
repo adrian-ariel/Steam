@@ -2,7 +2,7 @@
 
 Aplicação em React e Vite para explorar jogos e abrir suas páginas de detalhes. O código do aplicativo e os arquivos de mídia ficam em `STEAM/`.
 
-[Ver o catálogo no GitHub Pages](https://adrian-ariel.github.io/Steam/)
+[Acessar o catálogo na Vercel](https://steam-silk-two.vercel.app/)
 
 ## Executar localmente
 
